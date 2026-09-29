@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chat with Union Alpha",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/chat.mjs",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Ask once (prompts for question)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/once.mjs",
+      "args": ["${input:question}"],
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    { "id": "question", "type": "promptString", "description": "What do you want to ask Union Alpha?" }
+  ]
+}

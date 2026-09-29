@@ -1,0 +1,1 @@
+{ "name": "union-alpha-playground", "private": true, "type": "module", "scripts": { "chat": "node chat.mjs", "ask": "node once.mjs" } }
